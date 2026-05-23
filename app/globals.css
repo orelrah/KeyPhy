@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --font-heading: "Century Gothic", "Avenir Next", sans-serif;
+  --font-body: "Abadi MT Condensed Light", "Abadi MT Std", "Century Gothic", "Avenir Next", sans-serif;
+  --pearl: #e5e1e6;
+  --swan: #d9d7dd;
+  --silver-soft: #f2f1f4;
+  --silver-warm: #cfcdd6;
+  --graphite: #a6a3b0;
+  --graphite-deep: #6d6878;
+  --line: rgba(217, 215, 221, 0.74);
+  --line-strong: rgba(166, 163, 176, 0.42);
+  --accent: #d9d7dd;
+  --accent-strong: #cfccd6;
+  --accent-soft: rgba(217, 215, 221, 0.46);
+  --text-strong: #6d6878;
+  --text-soft: #817b8c;
+  --text-muted: #9f9aaa;
+}
+
+@theme inline {
+  --font-heading: var(--font-heading);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.94), transparent 34%),
+    radial-gradient(circle at top right, rgba(217, 215, 221, 0.44), transparent 28%),
+    linear-gradient(180deg, var(--silver-soft) 0%, var(--pearl) 50%, #f4f1f6 100%);
+  color: var(--text-strong);
+  font-family: var(--font-body);
+}
+
+.shell-background {
+  position: relative;
+  isolation: isolate;
+}
+
+.shell-background::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 14% 26%, rgba(217, 215, 221, 0.32), transparent 22%),
+    radial-gradient(circle at 82% 18%, rgba(207, 205, 214, 0.34), transparent 20%),
+    radial-gradient(circle at 74% 72%, rgba(166, 163, 176, 0.14), transparent 18%);
+}
+
+.shell-background::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.24;
+  background-image:
+    radial-gradient(circle at 20px 20px, rgba(217, 215, 221, 0.65) 0, rgba(217, 215, 221, 0.65) 2px, transparent 2px),
+    radial-gradient(circle at 76% 18%, rgba(255, 255, 255, 0.7) 0, transparent 18%),
+    radial-gradient(circle at 24% 88%, rgba(255, 255, 255, 0.78) 0, transparent 24%);
+  background-size: 120px 120px, 680px 680px, 860px 860px;
+  mask-image: radial-gradient(circle at center, black 45%, transparent 100%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-heading {
+  font-family: var(--font-heading), sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 191, 215, 0.85);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  body {
+    background:
+      radial-gradient(circle at top, rgba(255, 255, 255, 0.95), transparent 28%),
+      linear-gradient(180deg, var(--silver-soft) 0%, var(--pearl) 100%);
+  }
+}
