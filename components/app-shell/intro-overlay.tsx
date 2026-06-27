@@ -36,7 +36,7 @@ export function IntroOverlay({ onComplete }: IntroOverlayProps) {
         <div className="relative h-48 w-48 rounded-full border border-white/60 bg-[radial-gradient(circle,rgba(255,255,255,0.98),rgba(217,215,221,0.7)_40%,rgba(207,205,214,0.12)_70%,transparent_74%)] shadow-[0_40px_120px_rgba(166,163,176,0.14)]">
           <div className="absolute left-1/2 top-1/2 h-60 w-60 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/30" />
         </div>
-        <KeyphyWordmark className="items-center text-center" subtitle="Founder operating surface" titleClassName="text-7xl leading-none text-center" tone="muted" />
+        <KeyphyWordmark className="items-center text-center" subtitle="Drug discovery platform" titleClassName="text-7xl leading-none text-center" tone="muted" />
       </motion.div>
     </motion.div>
   );

@@ -7,7 +7,7 @@ import "@/app/globals.css";
 
 export const metadata: Metadata = {
   title: "KeyPhy",
-  description: "Founder operating system for AI-driven drug discovery and research intelligence.",
+  description: "AI-driven drug discovery and research intelligence platform.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

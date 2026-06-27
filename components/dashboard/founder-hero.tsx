@@ -11,7 +11,7 @@ export function FounderHero() {
       <Card className="relative overflow-hidden p-8 lg:p-10">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_18%,rgba(255,255,255,0.9),transparent_28%),radial-gradient(circle_at_80%_24%,rgba(255,255,255,0.5),transparent_20%),linear-gradient(180deg,rgba(255,255,255,0.3),rgba(217,215,221,0.08))]" />
         <div className="relative max-w-2xl">
-          <p className="text-xs uppercase tracking-[0.34em] text-[var(--text-muted)]">Founder operating surface</p>
+          <p className="text-xs uppercase tracking-[0.34em] text-[var(--text-muted)]">Drug discovery platform</p>
           <KeyphyWordmark className="mt-6" titleClassName="text-[clamp(4rem,9vw,7.5rem)] leading-none" />
           <h1 className="mt-8 font-heading text-4xl tracking-[-0.06em] text-[var(--text-strong)] lg:text-6xl">
             Drug discovery leadership, reduced to the next clear move.
